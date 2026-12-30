@@ -75,6 +75,7 @@
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -92,6 +93,7 @@
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
     </ClCompile>
@@ -109,7 +111,13 @@
     <QtRcc Include="CADSketcher.qrc"/>
     <QtUic Include="CADSketcher.ui"/>
     <QtMoc Include="CADSketcher.h"/>
+    <QtMoc Include="SketchCanvas.h"/>
+    <QtMoc Include="SketchDocument.h"/>
+    <ClInclude Include="Shape.h"/>
     <ClCompile Include="CADSketcher.cpp"/>
+    <ClCompile Include="Shape.cpp"/>
+    <ClCompile Include="SketchCanvas.cpp"/>
+    <ClCompile Include="SketchDocument.cpp"/>
     <ClCompile Include="main.cpp"/>
     <ClInclude Include="stdafx.h" />
     <ClCompile Include="stdafx.cpp">
